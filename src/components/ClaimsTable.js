@@ -25,9 +25,9 @@ const ClaimsTable = () => {
   const claims = [
     {
       id: "CL001",
-      holder: "John Doe",
+      holder: "Jaspreet kaur",
       date: "2024-12-01",
-      status: "Approved",
+      status: "Pending",
       amount: "$10,000",
       image: "/Sample1.png",
     },
@@ -73,12 +73,15 @@ const ClaimsTable = () => {
               <td>{claim.status}</td>
               <td>{claim.amount}</td>
               <td>
-                <button
+                <a href={claim.image} target="_blank" rel="noopener noreferrer">
+                  <button className="view-btn">View</button>
+                </a>
+                {/* <button
                   className="view-btn"
                   onClick={() => openModal(claim.image)}
                 >
                   View
-                </button>
+                </button> */}
               </td>
               <td>
                 <button className="action-btn" onClick={openForm}>

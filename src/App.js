@@ -1,7 +1,7 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Claims from "./Claims";
-import ClaimDetails from "./ClaimDetails";
+// import Claims from "./Claims";
+// import ClaimDetails from "./ClaimDetails";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ClaimsTable from "./components/ClaimsTable";
@@ -16,8 +16,8 @@ function App() {
           {/* <ClaimsTable /> */}
           <Routes>
             <Route path="/" element={<ClaimsTable />} />
-            <Route path="/claims" element={<Claims />} />
-            <Route path="/claims/details" element={<ClaimDetails />} />
+            {/* <Route path="/claims" element={<Claims />} />
+            <Route path="/claims/details" element={<ClaimDetails />} /> */}
           </Routes>
         </main>
         <Footer />
