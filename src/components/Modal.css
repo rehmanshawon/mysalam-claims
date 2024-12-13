@@ -1,0 +1,55 @@
+/* Modal Overlay - Default (Hidden) */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Modal Overlay - Visible State */
+.modal.visible {
+  display: flex; /* Makes the modal visible and centers it */
+}
+
+/* Modal Content */
+.modal-content {
+  background: white;
+  border-radius: 8px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content img {
+  padding: 20px;
+  max-width: 100%;
+  max-height: calc(80vh - 60px);
+  display: block;
+  margin: auto;
+}
+
+/* Modal Footer */
+.modal-footer {
+  background: #f8f8f8;
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}
+
+.modal-footer .close-btn {
+  background: #f00;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}

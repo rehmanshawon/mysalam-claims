@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  border-bottom: 1px solid #ddd;
+}
+
+/* Top Header Section */
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: white;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-brand img {
+  width: 247px;
+  height: 77px;
+}
+
+/* Language and Login Buttons */
+.header-actions {
+  display: flex;
+  gap: 0;
+  flex-direction: column;
+}
+
+.header-actions button {
+  width: 40px; /* Set width */
+  height: 40px; /* Set height */
+  border: none;
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Center text/icon */
+}
+
+#language-toggle {
+  background: red;
+}
+
+#login-btn {
+  background: #1a52a3;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#login-btn span {
+  font-size: 14px;
+}
+
+/* Navbar Section */
+.header-bottom {
+  background: #f8f9fa;
+  padding: 10px 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-link {
+  color: black;
+  text-align: left;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  display: inline-block;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  background-color: #1a52a3;
+  color: white;
+}
+
+.home-button {
+  background: #1a52a3;
+  color: white;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+
+.home-button:hover {
+  background: #1a52a3;
+}
+
+/* Claims Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+  text-align: left;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+table th {
+  background-color: #1a52a3;
+  color: white;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Footer Styling */
+footer {
+  font-size: 14px;
+}
+
+.footer-top {
+  padding-left: 20px;
+  padding-right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin: 20px 0;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+.footer-top img {
+  max-height: 40px;
+}
+
+.footer-bottom {
+  background-color: #1a52a3;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+}
