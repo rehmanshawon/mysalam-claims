@@ -7,7 +7,7 @@ variables:
 
   # Azure App Service variables
   AZURE_WEBAPP_NAME: 'mysalam-claim'
-  AZURE_SUBSCRIPTION: 'Azure subscription 1'
+  AZURE_SUBSCRIPTION: 'mysalam'
 
 stages:
 
