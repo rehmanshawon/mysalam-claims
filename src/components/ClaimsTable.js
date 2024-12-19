@@ -71,7 +71,7 @@ const ClaimsTable = () => {
               <td>{claim.holder}</td>
               <td>{claim.date}</td>
               <td>{claim.status}</td>
-              <td>{claim.amount}</td>
+              <td>{claim.amount.replace("$", "RM")}</td>
               <td>
                 <a href={claim.image} target="_blank" rel="noopener noreferrer">
                   <button className="view-btn">View</button>
