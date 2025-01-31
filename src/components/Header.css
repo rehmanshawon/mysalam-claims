@@ -51,6 +51,16 @@ header {
   justify-content: center;
   align-items: center; /* Center text/icon */
 }
+.view-clam-btn{
+  display: flex;
+  justify-content: center;
+}
+
+.view-clam-btn .view-btn{
+  margin: 0 3px;
+    padding: 3px;
+
+}
 
 #language-toggle {
   background: red;
@@ -97,17 +107,19 @@ header {
   color: white;
 }
 
-.home-button {
-  background: #1a52a3;
-  color: white;
+.btn {
   border-radius: 4px;
   display: inline-flex;
   align-items: center;
+  cursor: pointer;
   padding: 0.5rem 1rem;
+  border: none;
+  outline: none;
 }
 
-.home-button:hover {
+.active, .btn:hover {
   background: #1a52a3;
+  color: white;
 }
 
 /* Claims Table */

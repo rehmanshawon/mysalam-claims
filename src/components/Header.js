@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { useLocation } from "react-router-dom";
 import "./Header.css"; // Create CSS files for individual components if needed
 
@@ -18,6 +18,11 @@ const Header = () => {
     langButton.textContent = langButton.textContent === "ENG" ? "BM" : "ENG";
   };
 
+  const [activeLink, setActiveLink] = useState(location.pathname);
+  const handleNavClick = (path) => {
+    setActiveLink(path);
+  };
+
   return (
     <header>
       <div className="header-top">
@@ -35,14 +40,21 @@ const Header = () => {
       </div>
       <div className="header-bottom">
         <nav className="navbar">
-          <a href="#" className="home-button">
-            🏠
+          <a href="/" className={`btn ${activeLink === "/" ? "active" : ""}`}
+             onClick={() => handleNavClick("/")}> 🏠
           </a>
-          <span className="nav-link">About</span>
-          <span className="nav-link">Benefits</span>
-          <span className="nav-link">Information</span>
-          <span className="nav-link">FAQ</span>
-          <span className="nav-link">Contact Us</span>
+          <span className="nav-link btn">About</span>
+          <span className="nav-link btn">Benefits</span>
+          <span className="nav-link btn">Information</span>
+          <span className="nav-link btn">FAQ</span>
+          <span className="nav-link btn">Contact Us</span>
+          <a href="PatientInfo"
+          className={`nav-link btn ${
+            activeLink === "/PatientInfo" ? "active" : ""
+          }`}
+          onClick={() => handleNavClick("/PatientInfo")}
+          ><span>Submit Info</span>
+          </a>
         </nav>
       </div>
     </header>
