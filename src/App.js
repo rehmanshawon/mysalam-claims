@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ClaimsTable from "./components/ClaimsTable";
+import PatientForm from "./components/PatientForm";
 import "./App.css"; // For global styles
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
           {/* <ClaimsTable /> */}
           <Routes>
             <Route path="/" element={<ClaimsTable />} />
+            <Route path="/PatientInfo" element={<PatientForm />} />
             {/* <Route path="/claims" element={<Claims />} />
             <Route path="/claims/details" element={<ClaimDetails />} /> */}
           </Routes>

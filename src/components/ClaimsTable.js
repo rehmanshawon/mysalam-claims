@@ -72,9 +72,12 @@ const ClaimsTable = () => {
               <td>{claim.date}</td>
               <td>{claim.status}</td>
               <td>{claim.amount.replace("$", "RM")}</td>
-              <td>
+              <td className="view-clam-btn">
                 <a href={claim.image} target="_blank" rel="noopener noreferrer">
-                  <button className="view-btn">View</button>
+                  <button className="view-btn"> View Claim</button>
+                </a>
+                <a onClick={() => openModal(claim.image)} rel="noopener noreferrer">
+                  <button className="view-btn">View Info</button>
                 </a>
                 {/* <button
                   className="view-btn"
