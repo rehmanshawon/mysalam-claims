@@ -17,7 +17,7 @@ function App() {
           {/* <ClaimsTable /> */}
           <Routes>
             <Route path="/" element={<ClaimsTable />} />
-            <Route path="/PatientInfo" element={<PatientForm />} />
+            <Route path="/patient-info" element={<PatientForm />} />
             {/* <Route path="/claims" element={<Claims />} />
             <Route path="/claims/details" element={<ClaimDetails />} /> */}
           </Routes>

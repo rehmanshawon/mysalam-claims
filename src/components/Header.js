@@ -54,11 +54,11 @@ const Header = () => {
           <span className="nav-link btn">FAQ</span>
           <span className="nav-link btn">Contact Us</span>
           <a
-            href="/PatientInfo"
+            href="/patient-info"
             className={`nav-link btn ${
-              activeLink === "/PatientInfo" ? "active" : ""
+              activeLink === "/patient-info" ? "active" : ""
             }`}
-            onClick={() => handleNavClick("/PatientInfo")}
+            onClick={() => handleNavClick("/patient-info")}
           >
             <span>Submit Info</span>
           </a>
