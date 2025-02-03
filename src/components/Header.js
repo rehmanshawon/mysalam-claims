@@ -1,9 +1,11 @@
 import React, { useState } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
+
 import "./Header.css"; // Create CSS files for individual components if needed
 
 const Header = () => {
   const location = useLocation();
+  //const
   // Determine logo based on the current path
   const logoSrc =
     location.pathname === "/claims" || location.pathname === "/claims/details"
