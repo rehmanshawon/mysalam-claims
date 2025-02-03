@@ -1,11 +1,11 @@
 import React from "react";
-import { HashRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 // import Claims from "./Claims";
 // import ClaimDetails from "./ClaimDetails";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ClaimsTable from "./components/ClaimsTable";
-import PatientForm from "./components/PatientForm";
+import PatientForm from "./PatientForm";
 import "./App.css"; // For global styles
 
 function App() {
