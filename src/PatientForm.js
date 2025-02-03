@@ -470,13 +470,14 @@ const PatientForm = () => {
           </div>
 
           <div className="form-group">
-            <label htmlFor="Image_Path">Image Path</label>
+            {/* <label htmlFor="Image_Path">Image Path</label> */}
             <input
               type="text"
               id="Image_Path"
               name="Image_Path"
               value={formData.Image_Path}
               onChange={handleChange}
+              hidden={true}
             />
           </div>
 
