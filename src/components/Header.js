@@ -60,7 +60,11 @@ const Header = () => {
             className={`nav-link btn ${
               activeLink === "/patient-info" ? "active" : ""
             }`}
-            onClick={() => handleNavClick("/patient-info")}
+            onClick={() =>
+              handleNavClick(
+                "https://orange-smoke-0b8e89500.4.azurestaticapps.net/patient-info"
+              )
+            }
           >
             <span>Submit Info</span>
           </a>

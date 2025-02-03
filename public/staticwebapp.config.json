@@ -1,0 +1,12 @@
+{
+  "navigationFallback": {
+    "rewrite": "index.html",
+    "exclude": [
+      "*.{css,scss,js,png,gif,jpg,ico,svg,ttf,woff,woff2,txt,map,json}"
+    ]
+  },
+  "globalHeaders": {
+    "Content-Security-Policy": "default-src https: 'unsafe-eval' 'unsafe-inline'; object-src 'none'",
+    "Access-Control-Allow-Origin": "*"
+  }
+}
