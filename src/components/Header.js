@@ -40,20 +40,27 @@ const Header = () => {
       </div>
       <div className="header-bottom">
         <nav className="navbar">
-          <a href="/" className={`btn ${activeLink === "/" ? "active" : ""}`}
-             onClick={() => handleNavClick("/")}> 🏠
+          <a
+            href="/"
+            className={`btn ${activeLink === "/" ? "active" : ""}`}
+            onClick={() => handleNavClick("/")}
+          >
+            {" "}
+            🏠
           </a>
           <span className="nav-link btn">About</span>
           <span className="nav-link btn">Benefits</span>
           <span className="nav-link btn">Information</span>
           <span className="nav-link btn">FAQ</span>
           <span className="nav-link btn">Contact Us</span>
-          <a href="PatientInfo"
-          className={`nav-link btn ${
-            activeLink === "/PatientInfo" ? "active" : ""
-          }`}
-          onClick={() => handleNavClick("/PatientInfo")}
-          ><span>Submit Info</span>
+          <a
+            href="/PatientInfo"
+            className={`nav-link btn ${
+              activeLink === "/PatientInfo" ? "active" : ""
+            }`}
+            onClick={() => handleNavClick("/PatientInfo")}
+          >
+            <span>Submit Info</span>
           </a>
         </nav>
       </div>
