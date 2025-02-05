@@ -451,7 +451,7 @@ const PatientForm = () => {
           </div>
 
           <div className="form-group">
-            <label htmlFor="Scanned_Form">Scanned Form</label>
+            <label htmlFor="Scanned_Form">Discharge Note</label>
             <input
               type="file"
               id="Scanned_Form"
